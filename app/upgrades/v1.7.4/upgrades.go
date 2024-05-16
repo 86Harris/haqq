@@ -11,7 +11,7 @@ import (
 	liquidvestingkeeper "github.com/haqq-network/haqq/x/liquidvesting/keeper"
 )
 
-// CreateUpgradeHandler creates an SDK upgrade handler for v1.7.3
+// CreateUpgradeHandler creates an SDK upgrade handler for v1.7.4
 func CreateUpgradeHandler(
 	mm *module.Manager,
 	configurator module.Configurator,
